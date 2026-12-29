@@ -1,0 +1,4 @@
+*.exe
+*.o
+flashcard
+cards.txt
